@@ -1,0 +1,14 @@
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-groq
+fastapi
+loguru
+python-dotenv
+whisper
+sounddevice
+scipy
+streamlit
+supabase
+watchdog
